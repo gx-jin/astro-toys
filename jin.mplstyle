@@ -1,0 +1,73 @@
+font.family:        Times New Roman
+font.size:          16.0
+mathtext.fontset:   stix
+mathtext.default:   it # bfit
+
+axes.titleweight:   400
+axes.linewidth:     1.5
+axes.labelsize:     large
+axes.labelpad:      4.0
+axes.labelweight:   400
+axes.unicode_minus: False
+axes.xmargin:       .05
+axes.ymargin:       .05
+axes.zmargin:       .05
+axes.prop_cycle: cycler('color', ['3f90da', 'bd1f01', 'ffa90e',  '9467bd', 'a96b59', '92dadd', 'b9ac70', 'e76300', '94a4a2', '2D2D2D'])
+
+image.cmap:         cividis
+
+xtick.top:          True
+xtick.major.size:   6
+xtick.minor.size:   3
+xtick.major.width:  1.6
+xtick.minor.width:  0.8
+xtick.labelsize:    14
+xtick.direction:    in
+xtick.minor.ndivs:  10
+xtick.minor.visible:    True
+ytick.right:        True
+ytick.major.size:   6
+ytick.minor.size:   3
+ytick.major.width:  1.6
+ytick.minor.width:  0.8
+ytick.labelsize:    14
+ytick.direction:    in
+ytick.minor.ndivs:  10
+ytick.minor.visible:    True
+
+legend.framealpha:  0.5
+legend.fancybox:    False
+legend.markerscale: 1.0
+legend.fontsize:    medium
+legend.borderpad:     0.3
+legend.labelspacing:  0.3
+legend.handlelength:  1.3
+legend.handletextpad: 0.2
+legend.columnspacing: 0.7
+
+figure.dpi:         300
+figure.titleweight: 400
+
+figure.subplot.left:   0.01
+figure.subplot.right:  0.99
+figure.subplot.bottom: 0.01
+figure.subplot.top:    0.99
+figure.constrained_layout.use: True
+figure.constrained_layout.h_pad:  0.0
+figure.constrained_layout.w_pad:  0.0
+figure.constrained_layout.hspace: 0.05
+figure.constrained_layout.wspace: 0.05
+
+errorbar.capsize: 3
+
+hist.bins: auto
+
+scatter.edgecolors: none
+
+lines.linewidth: 2
+
+pdf.fonttype:       42
+pdf.compression:    9
+
+savefig.bbox:      tight
+savefig.pad_inches:  0.05
